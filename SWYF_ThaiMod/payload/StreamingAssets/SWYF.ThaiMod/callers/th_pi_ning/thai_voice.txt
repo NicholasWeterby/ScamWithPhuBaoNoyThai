@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai (Pak Tai, Hat Yai)
+gemini_voice=Laomedeia
+openai_voice=nova
+persona=a loud, very fast-talking 34-year-old online seller from Hat Yai, blunt, busy and clipped
+game_voice=shanice_dee_bishop

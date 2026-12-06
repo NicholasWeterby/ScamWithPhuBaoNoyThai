@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with a hint of Isan (Rayong factory worker)
+gemini_voice=Achernar
+openai_voice=shimmer
+persona=a shy, tired, kind 23-year-old factory worker in Rayong
+game_voice=ReesValleyGurl

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with an Isan accent (retired teacher, Udon Thani)
+gemini_voice=Rasalgethi
+openai_voice=onyx
+persona=a polite, slightly lecturing 61-year-old retired teacher from Udon Thani
+game_voice=silas_silo_brubaker (Dad)

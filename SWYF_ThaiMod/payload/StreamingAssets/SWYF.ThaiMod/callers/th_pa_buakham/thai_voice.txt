@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Phrae, shop owner)
+gemini_voice=Erinome
+openai_voice=coral
+persona=a brisk, practical 55-year-old teak furniture shop owner from Phrae
+game_voice=Troyana Blassingan

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai (Krabi boat driver)
+gemini_voice=Sadachbia
+openai_voice=verse
+persona=an easygoing, flirty 31-year-old longtail-boat driver from Krabi
+game_voice=ReesTheBro

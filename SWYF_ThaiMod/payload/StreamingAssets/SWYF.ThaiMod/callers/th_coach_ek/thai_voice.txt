@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (energetic seminar speaker)
+gemini_voice=Fenrir
+openai_voice=verse
+persona=an over-excited, fast, motivational 36-year-old Thai life coach and salesman
+game_voice=ReesTheBro

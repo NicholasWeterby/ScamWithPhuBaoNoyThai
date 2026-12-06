@@ -1,0 +1,4 @@
+# N36Za Voice (เสียงพรีเมียมของม็อด): ที่อยู่เซิร์ฟเวอร์ ไม่ใช่คีย์ส่วนตัว
+url=https://n36za-voice-792871347540.asia-southeast1.run.app
+# ปุ่ม "ซื้อรหัส / ลองฟรี" ในหน้าต่างม็อด
+buy_url=https://www.facebook.com/PSLUPIN/

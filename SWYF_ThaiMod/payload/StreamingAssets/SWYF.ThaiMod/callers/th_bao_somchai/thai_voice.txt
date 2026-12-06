@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Isan (Khon Kaen, young)
+gemini_voice=Puck
+openai_voice=verse
+persona=a cheerful, cheeky 24-year-old delivery rider from Khon Kaen with a strong Isan accent
+game_voice=kyle_curds_miller

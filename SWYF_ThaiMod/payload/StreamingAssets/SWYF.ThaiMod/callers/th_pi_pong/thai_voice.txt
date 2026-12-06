@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Bangkok street, motorbike taxi)
+gemini_voice=Zubenelgenubi
+openai_voice=ash
+persona=a rough, fast, streetwise 40-year-old Bangkok motorbike-taxi driver
+game_voice=Toothpick Smalls

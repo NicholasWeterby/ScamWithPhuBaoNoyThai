@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Bangkok Thai-Chinese (Yaowarat gold merchant)
+gemini_voice=Alnilam
+openai_voice=ash
+persona=a loud, impatient, rich 56-year-old Thai-Chinese gold-shop boss from Yaowarat, arrogant and fast-talking
+game_voice=wei_kevin_chen

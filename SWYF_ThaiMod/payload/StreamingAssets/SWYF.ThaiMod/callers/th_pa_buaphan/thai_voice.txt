@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Isan (Northeastern Thai, Lao-Isan)
+gemini_voice=Gacrux
+openai_voice=coral
+persona=a loud, warm but sharp-tongued 63-year-old Isan market auntie from Ubon Ratchathani, speaking thick Isan dialect
+game_voice=dorothy_mayfield

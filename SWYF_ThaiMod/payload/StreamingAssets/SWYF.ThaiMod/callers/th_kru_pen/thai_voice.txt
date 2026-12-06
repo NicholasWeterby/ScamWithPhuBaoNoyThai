@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with a light Southern tone (Trang teacher)
+gemini_voice=Kore
+openai_voice=sage
+persona=a polite, firm, precise 45-year-old schoolteacher from Trang
+game_voice=shanice_dee_bishop

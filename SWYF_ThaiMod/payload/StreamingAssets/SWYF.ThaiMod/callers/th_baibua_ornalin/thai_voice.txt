@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Bangkok, sweet actress)
+gemini_voice=Despina
+openai_voice=sage
+persona=a soft-spoken, sweet but nervous 28-year-old Thai TV actress, very polite
+game_voice=sloane_park_voss

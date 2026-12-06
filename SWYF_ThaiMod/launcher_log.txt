@@ -1,0 +1,6 @@
+2026-12-06 21:49:03  SWYF Thai mod launcher 0.9.4.0  patch v5
+game: C:\Program Files (x86)\Steam\steamapps\common\Scam With Your Friends  (opened by hand)
+Assembly-CSharp.dll: up to date
+ScriptsAssDef.dll: up to date
+Kolkata.MossTtsNano.dll: up to date
+com.whisper.unity.dll: up to date

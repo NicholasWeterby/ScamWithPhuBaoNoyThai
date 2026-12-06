@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Phayao, factory worker in Japan)
+gemini_voice=Iapetus
+openai_voice=echo
+persona=a tired, gentle 29-year-old factory worker from Phayao working in Japan
+game_voice=brayden_tugboat_mills

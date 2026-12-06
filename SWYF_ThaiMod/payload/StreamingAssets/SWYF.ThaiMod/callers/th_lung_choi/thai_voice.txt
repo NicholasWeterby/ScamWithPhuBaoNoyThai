@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Suphan Buri twang (Central Thai, rice-mill owner)
+gemini_voice=Umbriel
+openai_voice=ballad
+persona=a relaxed, folksy 59-year-old rice-mill owner from Suphan Buri with the famous Suphan twang
+game_voice=franklin_hyper

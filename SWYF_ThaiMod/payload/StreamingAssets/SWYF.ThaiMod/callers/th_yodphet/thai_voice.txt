@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with a light Isan accent (Buriram boxer)
+gemini_voice=Umbriel
+openai_voice=ballad
+persona=a kind, slow, humble 55-year-old retired Muay Thai champion with a light Isan accent
+game_voice=Kleetus Palmer

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Bangkok office worker)
+gemini_voice=Iapetus
+openai_voice=alloy
+persona=a polite, slightly nervous 26-year-old office worker in Bangkok
+game_voice=ReesNormalVoice

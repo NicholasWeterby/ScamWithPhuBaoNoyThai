@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Isan (Sakon Nakhon, old farmer)
+gemini_voice=Algenib
+openai_voice=onyx
+persona=a gruff, dry, suspicious 70-year-old buffalo farmer from Sakon Nakhon with thick Isan
+game_voice=EarlBuckHarlan

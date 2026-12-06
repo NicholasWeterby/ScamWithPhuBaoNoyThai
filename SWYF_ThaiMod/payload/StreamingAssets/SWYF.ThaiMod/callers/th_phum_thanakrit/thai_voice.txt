@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Bangkok, polished actor)
+gemini_voice=Algieba
+openai_voice=echo
+persona=a smooth, vain 32-year-old Thai soap-opera leading man, polished and dramatic
+game_voice=ReesNormalVoice

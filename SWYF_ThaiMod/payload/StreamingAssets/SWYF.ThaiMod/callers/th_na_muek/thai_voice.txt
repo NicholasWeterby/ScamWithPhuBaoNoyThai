@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (veteran comedian)
+gemini_voice=Sadachbia
+openai_voice=fable
+persona=a cheeky, lively 60-year-old Thai comedian, quick, joking, laughing
+game_voice=cletus_mudbug_thibodeaux

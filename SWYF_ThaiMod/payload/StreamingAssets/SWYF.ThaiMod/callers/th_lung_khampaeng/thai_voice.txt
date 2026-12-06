@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Kham Mueang, Chiang Mai)
+gemini_voice=Algenib
+openai_voice=onyx
+persona=a soft-spoken, slow, polite 68-year-old longan farmer from Chiang Mai, slightly hard of hearing, gentle northern sing-song
+game_voice=EarlBuckHarlan

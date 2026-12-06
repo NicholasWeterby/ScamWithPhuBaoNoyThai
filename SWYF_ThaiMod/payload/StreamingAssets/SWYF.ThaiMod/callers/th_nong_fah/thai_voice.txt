@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Pai tour guide)
+gemini_voice=Autonoe
+openai_voice=nova
+persona=a bright, friendly 26-year-old tour guide from Pai with a light northern accent
+game_voice=sloane_park_voss

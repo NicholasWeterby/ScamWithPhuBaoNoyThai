@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai with Pattani Malay (fishing-boat owner)
+gemini_voice=Enceladus
+openai_voice=ballad
+persona=a polite, warm 48-year-old Muslim fishing-boat owner from Pattani with a southern accent
+game_voice=ahmed_haddad

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with an Isan accent (Buriram police sergeant)
+gemini_voice=Alnilam
+openai_voice=ash
+persona=a blunt, loud, sarcastic 45-year-old Thai police sergeant with an Isan accent
+game_voice=ahmed_haddad

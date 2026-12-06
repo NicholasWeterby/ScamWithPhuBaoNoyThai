@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai (Nakhon Si Thammarat, rubber farmer)
+gemini_voice=Pulcherrima
+openai_voice=coral
+persona=a loud, fast, motherly 60-year-old rubber farmer from Nakhon Si Thammarat
+game_voice=dorothy_mayfield

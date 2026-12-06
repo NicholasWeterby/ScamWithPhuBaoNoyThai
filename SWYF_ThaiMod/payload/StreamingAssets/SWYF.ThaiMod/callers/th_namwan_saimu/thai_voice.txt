@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Chiang Rai, sweet influencer)
+gemini_voice=Zephyr
+openai_voice=coral
+persona=a sweet, bright, gentle 26-year-old influencer from Chiang Rai with a soft northern accent
+game_voice=sloane_park_voss

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Lampang, old grandmother)
+gemini_voice=Vindemiatrix
+openai_voice=sage
+persona=a gentle, slow, very polite 78-year-old grandmother from Lampang with a soft northern accent
+game_voice=ReesOldSenileFeller

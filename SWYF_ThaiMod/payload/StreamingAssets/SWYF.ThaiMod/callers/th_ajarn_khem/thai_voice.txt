@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (mysterious fortune-teller)
+gemini_voice=Charon
+openai_voice=fable
+persona=a slow, mysterious, self-important 50-year-old Thai celebrity fortune-teller
+game_voice=ReesWeirdStranger

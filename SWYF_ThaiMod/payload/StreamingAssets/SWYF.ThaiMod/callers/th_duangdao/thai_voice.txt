@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Isan-flavoured Thai (Roi Et luk thung singer)
+gemini_voice=Sulafat
+openai_voice=shimmer
+persona=a warm, playful 45-year-old luk thung singer from Roi Et with a strong stage voice and a hint of Isan
+game_voice=Troyana Blassingan

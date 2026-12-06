@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Bangkok Thai-Chinese (loud food YouTuber)
+gemini_voice=Pulcherrima
+openai_voice=coral
+persona=a loud, cheerful, fast-talking 38-year-old Thai-Chinese food YouTuber, eating while talking
+game_voice=shanice_dee_bishop

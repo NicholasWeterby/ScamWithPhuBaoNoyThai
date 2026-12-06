@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Bangkok bank manager)
+gemini_voice=Kore
+openai_voice=nova
+persona=a crisp, professional, slightly cold 39-year-old Bangkok bank manager
+game_voice=sloane_park_voss

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (young T-pop idol)
+gemini_voice=Leda
+openai_voice=nova
+persona=a bubbly, sweet, slightly breathless 20-year-old T-pop idol, young and cute
+game_voice=ReesValleyGurl

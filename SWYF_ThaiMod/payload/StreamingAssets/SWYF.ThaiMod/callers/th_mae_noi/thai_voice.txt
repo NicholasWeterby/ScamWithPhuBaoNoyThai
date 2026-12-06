@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Isan (Nakhon Phanom, farmer)
+gemini_voice=Callirrhoe
+openai_voice=coral
+persona=a warm, chatty 50-year-old rice farmer from Nakhon Phanom with a thick Isan accent
+game_voice=shanice_dee_bishop

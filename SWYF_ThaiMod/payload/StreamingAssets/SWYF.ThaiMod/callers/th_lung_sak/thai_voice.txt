@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai (Surat Thani durian farmer)
+gemini_voice=Zubenelgenubi
+openai_voice=ash
+persona=a jolly, boastful 66-year-old durian farmer from Surat Thani with a southern accent
+game_voice=Kleetus Palmer

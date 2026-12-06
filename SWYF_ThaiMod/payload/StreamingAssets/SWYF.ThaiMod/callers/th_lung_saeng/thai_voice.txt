@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Northern Thai (Nan, retired forestry officer)
+gemini_voice=Schedar
+openai_voice=onyx
+persona=a calm, measured, careful 63-year-old retired forestry officer from Nan
+game_voice=scambaiter old

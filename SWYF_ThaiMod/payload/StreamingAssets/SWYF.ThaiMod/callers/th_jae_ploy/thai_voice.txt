@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (bossy online-sales tycoon)
+gemini_voice=Kore
+openai_voice=nova
+persona=a confident, bossy, fast-talking 42-year-old Thai online-sales tycoon
+game_voice=Troyana Blassingan

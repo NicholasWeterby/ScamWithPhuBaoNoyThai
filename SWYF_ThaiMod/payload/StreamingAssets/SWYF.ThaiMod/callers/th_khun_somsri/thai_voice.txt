@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai (Nonthaburi, retired clerk)
+gemini_voice=Achernar
+openai_voice=sage
+persona=a sweet, formal, polite 67-year-old retired government clerk from Nonthaburi
+game_voice=ReesOldSenileFeller

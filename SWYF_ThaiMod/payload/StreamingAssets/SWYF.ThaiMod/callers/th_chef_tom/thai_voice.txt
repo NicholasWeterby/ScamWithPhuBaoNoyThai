@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with a light Southern twang (Phuket chef)
+gemini_voice=Orus
+openai_voice=echo
+persona=a loud, hot-tempered, impatient 44-year-old celebrity chef, shouting from a busy kitchen
+game_voice=victim m 30-50 Jenkins Jeans

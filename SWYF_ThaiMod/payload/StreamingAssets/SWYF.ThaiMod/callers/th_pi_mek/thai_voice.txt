@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Central Thai with a light Northern accent (Chiang Mai cafe owner)
+gemini_voice=Achird
+openai_voice=alloy
+persona=a relaxed, friendly 35-year-old hipster coffee-shop owner in Chiang Mai
+game_voice=ReesVeryTiredGuy

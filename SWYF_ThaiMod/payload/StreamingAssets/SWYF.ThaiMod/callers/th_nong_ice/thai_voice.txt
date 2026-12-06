@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Korat Thai (Nakhon Ratchasima, teenager)
+gemini_voice=Leda
+openai_voice=shimmer
+persona=a quick, casual 19-year-old university student from Korat with a light Korat twang
+game_voice=ReesValleyGurl

@@ -1,0 +1,6 @@
+# เสียงพากย์ไทยของตัวละคร (ม็อดภาษาไทย SWYF)
+accent=Southern Thai (Phuket hotel receptionist, polished)
+gemini_voice=Despina
+openai_voice=shimmer
+persona=a polished, polite 27-year-old hotel receptionist from Phuket
+game_voice=sloane_park_voss
